@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-oat: #f8f1e7;
+  --color-cream-cup: #fcf9f4;
+  --color-roast: #181310;
+  --color-roast-soft: #5c514a;
+  --color-espresso-dark: #141110;
+
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+:root {
+  --cf-accent: #1e4be6;
+  --cf-accent-soft: rgba(30, 75, 230, 0.14);
+  --surface-card: #fcf9f4;
+  --surface-elevated: #f8f1e7;
+  --surface-pill: rgba(252, 249, 244, 0.9);
+  --fg-main: #181310;
+  --fg-muted: #5c514a;
+}
+
+html[data-theme="dark"] {
+  background-color: #110e0c;
+  --surface-card: #1b1613;
+  --surface-elevated: #251f1b;
+  --surface-pill: rgba(27, 22, 19, 0.9);
+  --fg-main: #f6efe6;
+  --fg-muted: #b8aba0;
+}
+html[data-theme="dark"] body { background-color: #110e0c; color: #f6efe6; }
+html[data-theme="dark"] .cf-stage-bg { background: radial-gradient(78% 88% at 36% 36%, #201a16 0%, #120f0d 55%, #0c0a09 100%); }
+html[data-theme="dark"] .bg-cream-cup, html[data-theme="dark"] .bg-cream-cup\/95, html[data-theme="dark"] .bg-cream-cup\/90, html[data-theme="dark"] .bg-cream-cup\/85 { background-color: #1b1613 !important; }
+html[data-theme="dark"] .bg-oat { background-color: #110e0c !important; }
+html[data-theme="dark"] .text-roast { color: #f6efe6 !important; }
+html[data-theme="dark"] .text-roast-soft { color: #b8aba0 !important; }
+html[data-theme="dark"] .cf-spec-dd { color: #f6efe6; }
+html[data-theme="dark"] .cf-spec-dt { color: #a89a8f; }
+
+html { box-sizing: border-box; overflow-x: clip; background-color: #f8f1e7; }
+body { margin: 0; color: #181310; font-family: var(--font-display); overflow-x: clip; -webkit-font-smoothing: antialiased; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+.cf-stage-bg { background: radial-gradient(78% 88% at 36% 36%, #fcf9f4 0%, #f8f1e7 55%, #efe4d5 100%); transition: background 0.6s cubic-bezier(0.22, 1, 0.36, 1); }
+.cf-accent-bg { background-color: var(--cf-accent); transition: background-color 0.55s cubic-bezier(0.22, 1, 0.36, 1); }
+.cf-accent-text { color: var(--cf-accent); transition: color 0.45s cubic-bezier(0.22, 1, 0.36, 1); }
+.cf-eyebrow { font-family: var(--font-mono); font-size: 11px; font-weight: 600; letter-spacing: 0.24em; text-transform: uppercase; color: var(--cf-accent); }
+.cf-spec-dt { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: #6c6159; }
+.cf-spec-dd { margin-top: 5px; font-weight: 800; font-size: clamp(20px, 2vw, 32px); line-height: 1.02; letter-spacing: -0.03em; text-transform: uppercase; color: #181310; }
+
+.cf-hs {
+  position: absolute; display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 14px 0 10px;
+  border-radius: 99px; background: rgba(252, 249, 244, 0.95); color: #181310; font-weight: 700; font-size: 12px;
+  white-space: nowrap; box-shadow: 0 8px 24px rgba(24, 19, 16, 0.22); transform: translate(-50%, -50%);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s, color 0.25s;
+}
+.cf-hs:hover, .cf-hs[data-active="true"] { background: #181310; color: #fcf9f4; transform: translate(-50%, -50%) scale(1.05); }
+
+h1, h2, h3 { font-family: "Bricolage Grotesque", system-ui, sans-serif; letter-spacing: -0.03em; }
+body { font-family: "DM Sans", system-ui, sans-serif; }
