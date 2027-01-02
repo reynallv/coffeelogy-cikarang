@@ -59,6 +59,7 @@ export function CoffeelogyExperience() {
   const handleSelectMode = (nextId: BrewModeId) => {
     setModeId(nextId);
     setOrderAdded(false);
+    window.dispatchEvent(new CustomEvent("lenis-scroll-to", { detail: 0 }));
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
